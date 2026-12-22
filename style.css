@@ -1938,3 +1938,39 @@ h2 {
 .organisation-note a:hover {
     text-decoration: underline;
 }
+
+/* Reduce spacing between media coverage sections */
+
+.media-feature.section {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+/* SFECC Bank Payment QR Code */
+
+.bank-qr {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+.bank-qr h4 {
+    color: var(--green);
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.bank-qr img {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 12px;
+}
+
+.bank-qr p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
